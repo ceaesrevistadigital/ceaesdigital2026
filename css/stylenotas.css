@@ -15,20 +15,6 @@
     padding: 30px 35px;
 }
 
-/* ---- TABLET: pantallas menores a 900px ---- */
-@media (max-width: 900px) {
-    .contenedor-nota {
-        /* Las dos columnas pasan a una sola */
-        grid-template-columns: 1fr;
-    }
-}
-
-/* ---- CELULAR: pantallas menores a 580px ---- */
-@media (max-width: 580px) {
-    .contenedor-nota {
-        margin: 20px auto;
-        padding: 0 12px;
-    }
 
 
 .columnauno img{
@@ -110,3 +96,18 @@ p{
     display: block;
     border-radius: 4px;
 }
+
+/* ---- TABLET: pantallas menores a 900px ---- */
+@media (max-width: 900px) {
+    .contenedor-nota {
+        /* Las dos columnas pasan a una sola */
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ---- CELULAR: pantallas menores a 580px ---- */
+@media (max-width: 580px) {
+    .contenedor-nota {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
