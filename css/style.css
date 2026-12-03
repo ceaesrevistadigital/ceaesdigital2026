@@ -42,7 +42,7 @@ nav {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    flex-wrap: wrap; 
+    flex-wrap: nowrap; 
     gap: 10px;
     margin-bottom: 50px;
     padding: 12px 20px;
