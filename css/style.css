@@ -61,6 +61,9 @@ a:hover {
     color: #4a4a4a;
 }
 
+header nav a {
+    font-size: 12px;
+}
 /* --- DISEÑO DEL CARRUSEL ORIGINAL --- */
 .carousel-item img {
     width: 100vh;
