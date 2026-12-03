@@ -61,14 +61,15 @@ p{
     font-weight: 1000;
 
 }
-.publicidad{
-    width: 300px;
-    height: auto;
-}     
+     
    
         
 
-
+.publicidad{
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+}
 
 
 
